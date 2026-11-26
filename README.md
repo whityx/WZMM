@@ -4,8 +4,6 @@
   <img src="wzmm-banner.png" alt="WZMM Banner" width="840" />
 </p>
 
-<h1 align="center">WZMM</h1>
-
 <p align="center">
   <img src="https://xmoe.vercel.app/api/card" />
 </p>
